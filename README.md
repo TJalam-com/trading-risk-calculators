@@ -60,6 +60,10 @@ expectancy({ winRate: 0.4, avgWin: 300, avgLoss: 100 });
 
 These are the same calculations used by the free calculators on MoneyFlock: [position size](https://www.moneyflock.com/tools/forex-position-size-calculator), [lot size](https://www.moneyflock.com/tools/lot-size-calculator), [pip value](https://www.moneyflock.com/tools/pip-value-calculator), [trade risk](https://www.moneyflock.com/tools/trade-risk-calculator) and [Kelly criterion](https://www.moneyflock.com/tools/kelly-criterion-calculator).
 
+## Author
+
+Built by [TJ Alam](https://tjalam.com), who builds [custom trading platforms](https://tjalam.com/trading-platform-development) and [broker and exchange API integrations](https://tjalam.com/broker-api-integration).
+
 ## Disclaimer
 
 This is educational software, not financial advice. Check your broker's contract specs (lot size, pip value, multiplier) before you trade.
